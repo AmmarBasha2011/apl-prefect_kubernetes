@@ -1,0 +1,20 @@
+{
+  "name": "prefect_kubernetes",
+  "package": "prefect-kubernetes",
+  "version": "1.0.0",
+  "title": "مكتبة prefect_kubernetes — مكتبة prefect_kubernetes للغة APL للغة APL",
+  "description": "مكتبة prefect_kubernetes للغة APL. كلمات عربية للغة APL تلف حزمة prefect_kubernetes.",
+  "entry": "prefect_kubernetes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prefect-kubernetes"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prefect_kubernetes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prefect_kubernetes"
+}
